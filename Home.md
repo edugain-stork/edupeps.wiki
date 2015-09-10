@@ -40,11 +40,17 @@ Install STORK2 binary packages
 Finally build
 - mvn clean package
 (A lot of downloads should occur if it is a clean machine or you don't develop a lot with java)
-
+This will create target/edupeps-0.0.2.war
 
 
 
 
 ### Deploying
+We are going to use $TOMCAT as your tomcat deployment path and $EDUPEPS as the path where you downloaded and build this software.
+- cd $TOMCAT/webapps/
+- ln -s $EDUPEPS/target/edupeps-0.0.2.war edupeps.war
+edupeps path will be created automatically by tomcat, if not restart the service.
+
+### Configuring
 
 
