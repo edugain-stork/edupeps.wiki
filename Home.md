@@ -18,6 +18,8 @@ This piece os software is the implementation of the solution proposed to integra
 
 The role of this software is acting as a proxy where the translation between SAMLint <--> SAMLstork and the attribute mapping is done. This software is a proof of concept and is provided as it is.
 
+This work is being done as part of the Géant GN4 project in collaboration with eid Stork2.
+
 ## Installation
 ### Pre-requisites
 Here are listed the versions of the software used during our pilot. The software can probably work with older and newer versions. The software has been tested over debian but there is no restriction in running it in any other platform.
