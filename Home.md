@@ -23,7 +23,7 @@ The role of this software is acting as a proxy where the translation between SAM
 Here are listed the versions of the software used during our pilot. The software can probably work with older and newer versions. The software has been tested over debian but there is no restriction in running it in any other platform.
 - Tomcat7 (7.0.28 recommended)
 - Maven2 (2.2.1)
-- oracle java2 sdk (1.7.0)
+- oracle java2 sdk (1.7.0 Do not forget to make sure oracle java is being used. In debian: update-java-alternatives -s j2sdk1.7-oracle)
 - git (any version would do)
 
 
@@ -31,8 +31,15 @@ Here are listed the versions of the software used during our pilot. The software
 In any of your home directories, exec the following commands
 - git clone https://github.com/edugain-stork/edupeps.git
 - cd edupeps
+
+Install STORK2 binary packages
+- mvn install:install-file -DgroupId=eu.stork -DartifactId=SamlEngine -Dversion=1.4.2 -Dpackaging=jar -Dfile=WebContent/WEB-INF/lib/SamlEngine-1.4.2.jar
+- mvn install:install-file -DgroupId=eu.stork -DartifactId=Commons -Dversion=1.4.2 -Dpackaging=jar -Dfile=WebContent/WEB-INF/lib/Commons-1.4.2.jar
+- mvn install:install-file -DgroupId=eu.storkWebedu -DartifactId=translator -Dversion=0.0.1-SNAPSHOT -Dpackaging=jar -Dfile=WebContent/WEB-INF/lib/translator-0.0.1-SNAPSHOT.jar
+
+Finally build
 - mvn clean package
-(A lot of downloads should occur)
+(A lot of downloads should occur if it is a clean machine or you don't develop a lot with java)
 
 
 
