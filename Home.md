@@ -24,5 +24,20 @@ Here are listed the versions of the software used during our pilot. The software
 - Tomcat7 (7.0.28 recommended)
 - Maven2 (2.2.1)
 - oracle java2 sdk (1.7.0)
+- git (any version would do)
+
+
+### Cloning and building
+In any of your home directories, exec the following commands
+- git clone https://github.com/edugain-stork/edupeps.git
+- cd edupeps
+- mvn clean package
+(A lot of downloads should occur)
+
+
+
+
+
+### Deploying
 
 
