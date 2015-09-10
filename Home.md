@@ -22,7 +22,7 @@ The role of this software is acting as a proxy where the translation between SAM
 ### Pre-requisites
 Here are listed the versions of the software used during our pilot. The software can probably work with older and newer versions. The software has been tested over debian but there is no restriction in running it in any other platform.
 - Tomcat7 (7.0.28 recommended)
-- Maven (2.2.1)
+- Maven2 (2.2.1)
 - oracle java2 sdk (1.7.0)
 
 
