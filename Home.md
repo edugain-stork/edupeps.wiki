@@ -1,3 +1,5 @@
+# ---WORK IN PROGRESS---
+# About eduGAIN and STORK
 Person mobility is a fact nowadays. People move either temporally or indefinitely to new locations to carry on their businesses. The EU has, since its conception, supported the mobility freedom across the integrating countries, persons move between countries as has never be seen before. In a more restricted way, researchers, students, teachers and in general education related personnel collaborate, visit and in conclusion
 move between research and education entities broadly.
 
@@ -11,8 +13,16 @@ EduGAIN is a service developed within the GÉANT project. eduGAIN interconnects
 world, simplifying access to content, services and resources for the global research and education community. eduGAIN enables the trustworthy exchange of information related to identity, authentication and authorisation (AAI) by coordinating elements of the federations technical infrastructure and providing a policy framework that controls this information exchange. In the eduGAIN model there is usually one Identity Federation per country participating and by 2014 eduGAIN counts 24 Identity Federations as members, while 7 more are
 in the process of joining. These numbers account for 100% coverage of the production Identity Federations for Research and Education globally. Typically in eduGAIN, the federations rely on the home organizations of the users (in practice IT department of universities and research institutes) to operate Identity Providers.
 
+# The eduPEPS
 This piece os software is the implementation of the solution proposed to integrate eduGAIN and STORK. The name eduPEPS comes from the union of eduGAIN and PEPS (Pan European Proxy Service), the backbone STORK element.
 
 The role of this software is acting as a proxy where the translation between SAMLint <--> SAMLstork and the attribute mapping is done. This software is a proof of concept and is provided as it is.
+
+## Installation
+### Pre-requisites
+Here are listed the versions of the software used during our pilot. The software can probably work with older and newer versions. The software has been tested over debian but there is no restriction in running it in any other platform.
+- Tomcat7 (7.0.28 recommended)
+- Maven (2.2.1)
+- oracle java2 sdk (1.7.0)
 
 
