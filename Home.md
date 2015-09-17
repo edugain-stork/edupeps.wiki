@@ -20,8 +20,8 @@ The role of this software is acting as a proxy where the translation between SAM
 
 This work is being done as part of the Géant GN4 project in collaboration with eid Stork2.
 
-## Installation
-### Pre-requisites
+# Installation
+## Pre-requisites
 Here are listed the versions of the software used during our pilot. The software can probably work with older and newer versions. The software has been tested over debian but there is no restriction in running it in any other platform.
 - Tomcat7 (7.0.28 recommended)
 - Maven2 (2.2.1)
@@ -29,7 +29,7 @@ Here are listed the versions of the software used during our pilot. The software
 - git (any version would do)
 
 
-### Cloning and building
+## Cloning and building
 In any of your home directories, exec the following commands
 - git clone https://github.com/edugain-stork/edupeps.git
 - cd edupeps
@@ -47,12 +47,28 @@ This will create target/edupeps-0.0.2.war
 
 
 
-### Deploying
+## Deploying
 We are going to use $TOMCAT as your tomcat deployment path and $EDUPEPS as the path where you downloaded and build this software.
 - cd $TOMCAT/webapps/
 - ln -s $EDUPEPS/target/edupeps-0.0.2.war edupeps.war
 edupeps path will be created automatically by tomcat, if not restart the service.
 
-### Configuring
+## Configuring
+### src/main/resources/proxyconfig.properties
+In this file values such as service urls are configured. Also static metadata information regarding attributes to request is set.
+- proxy.peps <-- url for the Stork PEPS to which the eduPEPS will send the authentication requests when acting as a eduGAIN IdP.
+- proxy.sp* <-- variables used in STORK to identify a precise SP.
+- proxy.apps <-- With this variable we can create as many applications (e.g: APP1) as needed to which set metadata information:
+  * proxy.apps.APP1.mandatoryattributes <-- Attributes to be requested as mandatory to STORK, if any of these attributes is not found authentication is broken.
+  * proxy.apps.APP1.optionalattributes <-- Attributes to be requested as optional to STORK, if any of these attributes is not found the situation is just ignored
+  * proxy.apps.APP1.url <-- Source service url.
+
+### src/main/resources/SignModule_SP.xml
+This file has the STORK signature configuration with which STORK entities are entrusted. The information is stored in JKS format. For more information about practical use of jks visit https://www.sslshopper.com/article-most-common-java-keytool-keystore-commands.html
+
+### src/main/resources/en.properties
+### src/main/resources/es.properties
+These files contain the messages in English and Spanish correspondingly.
+
 
 
